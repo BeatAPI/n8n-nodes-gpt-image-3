@@ -15,8 +15,8 @@
 Automate **GPT Image 3 (Aurora) / GPT Image 3** (`gpt-image-2.6-flare-beta`) generation pipelines directly inside **n8n** with automatic `Idempotency-Key` headers, built-in asynchronous polling, a single **BeatAPI API** Bearer credential, and a ready-to-import workflow JSON template.
 
 - **Model Page & Docs:** [beatapi.io/gpt-image-2-6-api](https://beatapi.io/gpt-image-2-6-api)
-- **66+ Verified Prompt Gallery (EN/ZH/JA):** [beatapi.io/gpt-image-2-6-prompts](https://beatapi.io/gpt-image-2-6-prompts)
-- **Official Launch & SDK 3.8.0 Guide:** [GPT Image 3 (Aurora) Leaks & Release Watch — BeatAPI Analysis](https://beatapi.io/blog/gpt-image-3-aurora-leaks)
+- **Verified Prompt Gallery:** [beatapi.io/gpt-image-2-6-prompts](https://beatapi.io/gpt-image-2-6-prompts)
+- **In-Depth Guide & Benchmarks:** [GPT Image 3 (Aurora) Leaks & Release Watch — BeatAPI Analysis](https://beatapi.io/blog/gpt-image-3-aurora-leaks)
 - **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
 - **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 

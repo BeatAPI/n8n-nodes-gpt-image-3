@@ -1,0 +1,62 @@
+{
+  "name": "n8n-nodes-gpt-image-3",
+  "version": "1.0.0",
+  "description": "n8n community node for GPT Image 3 via BeatAPI (gpt-image-2.6-flare-beta): GPT Image 3 (Aurora) watchlist integration running today on BeatAPI live GPT Image 2.6 Flare & Sunburst Beta (1K $0.013, 4K $0.03, 16 refs & animated GIF).",
+  "keywords": [
+    "gpt-image-3",
+    "gpt-image-3-api",
+    "gpt-image-2-6",
+    "gpt-image-aurora",
+    "openai-image",
+    "ai-image",
+    "ai-image-generation",
+    "text-to-image",
+    "image-to-image",
+    "image-editing",
+    "gif-generation",
+    "4k-image",
+    "image-api",
+    "generative-ai",
+    "beatapi",
+    "n8n",
+    "n8n-nodes",
+    "n8n-community-node",
+    "n8n-community-node-package",
+    "workflow-automation"
+  ],
+  "license": "MIT",
+  "homepage": "https://beatapi.io/gpt-image-2-6-api",
+  "author": {
+    "name": "BeatAPI",
+    "email": "support@beatapi.io"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BeatAPI/n8n-nodes-gpt-image-3.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test tests/native-workflow.test.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/BeatApiApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/BeatApiGptImage3/BeatApiGptImage3.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.8.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
